@@ -1,0 +1,9 @@
+In der Seitenverwaltung, gibt es einige versteckte Funktionen. Wenn Sie zum Beispiel vorne bei einer Seite auf den Seitennamen klicken, gelangen Sie zu den Inhalten auf dieser Seite. Mit einem Doppelklick in den leeren Bereich zwischen Seitennamen und URL, gelangen Sie zum Formular um die entsprechende Seite zu editieren. Auf den meisten Seiten gelangen Sie durch Tastenruck der Taste "ESC" (Escape) zur vorherigen Ansicht zurück - bei den Formularen gib es auch immer einen Button "Abbrechen".
+
+<img src="http://blog.phaziz.com/wp-content/uploads/2015/08/Bildschirmfoto-2015-08-07-um-11.58.52.png" alt="ConstructrCMS - Seitenverwaltung" width="1603" height="642" class="aligncenter size-full wp-image-795" />
+
+Der Seitenbaum wird Ihnen auf dieser Seite so angezeigt, wie er von Ihnen angelegt wurde - die entsprechende Hierarchie wird abgebildet.
+
+Ein Klick auf den entsprechenden Eintrag URL in der Spalte, öffnet die gewünschte Seite im Browser so wie sie auch Ihre Besucher sehen. Zur besseren Übersicht wird Ihnen in der Seitenverwaltung auch gleich das zugewiesene Template zu jeder Seite angezeigt (Spalte "Template").
+
+Am Ende einer jeden Zeile finden Sie mehrere Icons: Seitensortierung nach oben und unten im Seitenbaum. Ein Icon um zu den Inhalten der entsprechenden Seite zu gelangen. Ein Stiftsymbol-Icon, über das die Seiteneigenschaften editiert werden können. Ein Icon um die Sichtbarkeit der Seite zu steuern (Sichtbar in Navigation / unsichtbar in Navigation). Ein Icon um die Seite im Frontend anzuzeigen - die entsprechende Seite öffnet sich in einem neuen Browser-Tab. Ein Icon um die Seite zu löschen - dies geht nur, sofern keine Inhalte mehr auf der gewünschten Seite vorhanden sind. Selbstverständlich gibt es hier vor dem endgültigen Löschen eine Sicherheitsabfrage.
