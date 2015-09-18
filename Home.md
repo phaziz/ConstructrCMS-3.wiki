@@ -2,7 +2,7 @@ Welcome to the ConstructrCMS-3 wiki!
 
 ConstructrCMS (http://constructr-cms.org) based on FatFree-Framework, Materialize CSS, MySQL/PDO, jQuery/Javascript and Passion!
 
-That's it for now (Version 3.0 / 2015-08-28):
+That's it for now (Version 3.0 / 2015-09-18):
 
 - FrontEndCache-System (automatic, File based)
 - FrontEnd OutputCompression (HTML, HTML5, CSS & JS)
