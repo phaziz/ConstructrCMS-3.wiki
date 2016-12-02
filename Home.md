@@ -2,7 +2,7 @@ Constructr CMS 3.0
 ==================
 ConstructrCMS (http://constructr-cms.org) based on FatFree-Framework, Materialize CSS, MySQL/PDO, jQuery/Javascript and Passion!
 
-That's it for now (Version 3.0 / 2015-10-27):
+That's it for now (Version 3.0 / 2016-12-02):
 
     - Image editing/filter Functions
     - Clear FrontendCache's
